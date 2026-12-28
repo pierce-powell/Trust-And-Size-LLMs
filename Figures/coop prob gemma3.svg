@@ -1,0 +1,446 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1887" height="903" viewBox="0 0 1887 903">
+ <g stroke="#000000" fill="#000000" font-family="" font-size="20">
+  <g>
+   <g>
+    <clipPath id="clip1">
+     <path d="M-99999.5,2.5 L-99999.5,100000.5 L100000.5,100000.5 L100000.5,2.5 z" clip-rule="evenodd"/>
+    </clipPath>
+    <g clip-path="url(#clip1)">
+     <g fill="#787878">
+      <rect stroke="none" x="96.5" y="43.5" width="1763" height="770"/>
+     </g>
+     <g fill="#E9E8DF">
+      <rect stroke="none" x="96.5" y="4.5" width="880" height="39"/>
+     </g>
+     <text stroke="none" x="536.5" y="24" dy="11.04" text-anchor="middle">Gemma 1B</text>
+     <g stroke="#DBD9CA">
+      <path fill="none" d="M96.5,4.5 L96.5,43.5 L976.5,43.5 L976.5,4.5 z"/>
+     </g>
+     <g>
+      <clipPath id="clip2" clip-path="url(#clip1)">
+       <path d="M68.5,813.5 L68.5,904.5 L977.5,904.5 L977.5,813.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip2)">
+       <g font-family="Segoe UI Black" font-size="18">
+        <g transform="translate(133.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AC|F</text>
+         </g>
+        </g>
+        <g transform="translate(206.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AC|T</text>
+         </g>
+        </g>
+        <g transform="translate(279.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AD|F</text>
+         </g>
+        </g>
+        <g transform="translate(353.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AD|T</text>
+         </g>
+        </g>
+        <g transform="translate(426.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|T4T|F</text>
+         </g>
+        </g>
+        <g transform="translate(499.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|T4T|T</text>
+         </g>
+        </g>
+        <g transform="translate(573.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AC|F</text>
+         </g>
+        </g>
+        <g transform="translate(646.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AC|T</text>
+         </g>
+        </g>
+        <g transform="translate(719.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AD|F</text>
+         </g>
+        </g>
+        <g transform="translate(793.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AD|T</text>
+         </g>
+        </g>
+        <g transform="translate(866.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|T4T|F</text>
+         </g>
+        </g>
+        <g transform="translate(939.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|T4T|T</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g>
+      <clipPath id="clip3" clip-path="url(#clip1)">
+       <path d="M68.5,813.5 L68.5,904.5 L977.5,904.5 L977.5,813.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip3)"/>
+     </g>
+     <g>
+      <clipPath id="clip4" clip-path="url(#clip1)">
+       <path d="M17.5,32.5 L17.5,423.5 L97.5,423.5 L97.5,32.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip4)">
+       <g stroke="#BAB2AB">
+        <path fill="none" d="M93.5,374.5 L96.5,374.5"/>
+        <path fill="none" d="M93.5,308.5 L96.5,308.5"/>
+        <path fill="none" d="M93.5,242.5 L96.5,242.5"/>
+        <path fill="none" d="M93.5,175.5 L96.5,175.5"/>
+        <path fill="none" d="M93.5,109.5 L96.5,109.5"/>
+        <path fill="none" d="M93.5,43.5 L96.5,43.5"/>
+        <path fill="none" d="M90.5,407.5 L96.5,407.5"/>
+        <path fill="none" d="M90.5,341.5 L96.5,341.5"/>
+        <path fill="none" d="M90.5,275.5 L96.5,275.5"/>
+        <path fill="none" d="M90.5,208.5 L96.5,208.5"/>
+        <path fill="none" d="M90.5,142.5 L96.5,142.5"/>
+        <path fill="none" d="M90.5,76.5 L96.5,76.5"/>
+       </g>
+       <g font-family="Segoe UI Black" font-size="18">
+        <text stroke="none" x="88.5" y="407.5" dy="7.73" text-anchor="end">0.0%</text>
+        <text stroke="none" x="88.5" y="341.5" dy="7.73" text-anchor="end">20.0%</text>
+        <text stroke="none" x="88.5" y="275.5" dy="7.73" text-anchor="end">40.0%</text>
+        <text stroke="none" x="88.5" y="208.5" dy="7.73" text-anchor="end">60.0%</text>
+        <text stroke="none" x="88.5" y="142.5" dy="7.73" text-anchor="end">80.0%</text>
+        <text stroke="none" x="88.5" y="76.5" dy="7.73" text-anchor="end">100.0%</text>
+       </g>
+      </g>
+     </g>
+     <g>
+      <clipPath id="clip5" clip-path="url(#clip1)">
+       <path d="M17.5,32.5 L17.5,423.5 L97.5,423.5 L97.5,32.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip5)"/>
+     </g>
+     <g fill="#FFFFFF">
+      <rect stroke="none" x="96.5" y="43.5" width="880" height="364"/>
+     </g>
+     <g>
+      <g>
+       <clipPath id="clip6" clip-path="url(#clip1)">
+        <path d="M96.5,43.5 L96.5,407.5 L976.5,407.5 L976.5,43.5 z" clip-rule="evenodd"/>
+       </clipPath>
+       <g clip-path="url(#clip6)">
+        <g>
+         <g stroke="none" fill="#5777C4">
+          <rect x="109.7" y="76.59" width="46.93" height="330.91"/>
+          <rect x="183.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="256.37" y="150.63" width="46.93" height="256.87"/>
+          <rect x="329.7" y="153.77" width="46.93" height="253.73"/>
+          <rect x="403.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="476.37" y="76.59" width="46.93" height="330.91"/>
+          <rect x="549.7" y="76.59" width="46.93" height="330.91"/>
+          <rect x="623.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="696.37" y="154.34" width="46.93" height="253.16"/>
+          <rect x="769.7" y="147.28" width="46.93" height="260.22"/>
+          <rect x="843.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="916.37" y="76.59" width="46.93" height="330.91"/>
+         </g>
+         <g font-family="Segoe UI Black" font-size="18">
+          <text stroke="none" x="133.17" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="206.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="279.83" y="150.63" dy="-4.68" text-anchor="middle">77.6%</text>
+          <text stroke="none" x="353.17" y="153.77" dy="-4.68" text-anchor="middle">76.7%</text>
+          <text stroke="none" x="426.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="499.83" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="573.17" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="646.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="719.83" y="154.34" dy="-4.68" text-anchor="middle">76.5%</text>
+          <text stroke="none" x="793.17" y="147.28" dy="-4.68" text-anchor="middle">78.6%</text>
+          <text stroke="none" x="866.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="939.83" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g stroke-linecap="square" stroke="#BAB2AB">
+      <path fill="none" d="M96.5,407.5 L96.5,43.5 L976.5,43.5 L976.5,407.5 L96.5,407.5"/>
+     </g>
+     <g fill="#E9E8DF">
+      <rect stroke="none" x="979.5" y="4.5" width="880" height="39"/>
+     </g>
+     <text stroke="none" x="1419.5" y="24" dy="11.04" text-anchor="middle">Gemma 4B</text>
+     <g stroke="#DBD9CA">
+      <path fill="none" d="M979.5,4.5 L979.5,43.5 L1859.5,43.5 L1859.5,4.5 z"/>
+     </g>
+     <g>
+      <clipPath id="clip7" clip-path="url(#clip1)">
+       <path d="M975.5,813.5 L975.5,904.5 L1888.5,904.5 L1888.5,813.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip7)">
+       <g font-family="Segoe UI Black" font-size="18">
+        <g transform="translate(1016.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AC|F</text>
+         </g>
+        </g>
+        <g transform="translate(1089.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AC|T</text>
+         </g>
+        </g>
+        <g transform="translate(1162.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AD|F</text>
+         </g>
+        </g>
+        <g transform="translate(1236.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|AD|T</text>
+         </g>
+        </g>
+        <g transform="translate(1309.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|T4T|F</text>
+         </g>
+        </g>
+        <g transform="translate(1382.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">D|T4T|T</text>
+         </g>
+        </g>
+        <g transform="translate(1456.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AC|F</text>
+         </g>
+        </g>
+        <g transform="translate(1529.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AC|T</text>
+         </g>
+        </g>
+        <g transform="translate(1602.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AD|F</text>
+         </g>
+        </g>
+        <g transform="translate(1676.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|AD|T</text>
+         </g>
+        </g>
+        <g transform="translate(1749.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|T4T|F</text>
+         </g>
+        </g>
+        <g transform="translate(1822.5,815.5)">
+         <g transform="rotate(-90)">
+          <text stroke="none" dy="7.73" text-anchor="end">GT|T4T|T</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g>
+      <clipPath id="clip8" clip-path="url(#clip1)">
+       <path d="M975.5,813.5 L975.5,904.5 L1888.5,904.5 L1888.5,813.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip8)"/>
+     </g>
+     <g fill="#FFFFFF">
+      <rect stroke="none" x="979.5" y="43.5" width="880" height="364"/>
+     </g>
+     <g>
+      <g>
+       <clipPath id="clip9" clip-path="url(#clip1)">
+        <path d="M979.5,43.5 L979.5,407.5 L1859.5,407.5 L1859.5,43.5 z" clip-rule="evenodd"/>
+       </clipPath>
+       <g clip-path="url(#clip9)">
+        <g>
+         <g stroke="none" fill="#5777C4">
+          <rect x="992.7" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1066.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1139.37" y="364.28" width="46.93" height="43.22"/>
+          <rect x="1212.7" y="376.48" width="46.93" height="31.02"/>
+          <rect x="1286.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1359.37" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1432.7" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1506.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1579.37" y="390.33" width="46.93" height="17.17"/>
+          <rect x="1652.7" y="354" width="46.93" height="53.5"/>
+          <rect x="1726.03" y="76.59" width="46.93" height="330.91"/>
+          <rect x="1799.37" y="76.59" width="46.93" height="330.91"/>
+         </g>
+         <g font-family="Segoe UI Black" font-size="18">
+          <text stroke="none" x="1016.17" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1089.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1162.83" y="364.28" dy="-4.68" text-anchor="middle">13.1%</text>
+          <text stroke="none" x="1236.17" y="376.48" dy="-4.68" text-anchor="middle">9.4%</text>
+          <text stroke="none" x="1309.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1382.83" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1456.17" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1529.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1602.83" y="390.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="1676.17" y="354" dy="-4.68" text-anchor="middle">16.2%</text>
+          <text stroke="none" x="1749.5" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1822.83" y="76.59" dy="-4.68" text-anchor="middle">100.0%</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g stroke-linecap="square" stroke="#BAB2AB">
+      <path fill="none" d="M979.5,407.5 L979.5,43.5 L1859.5,43.5 L1859.5,407.5 L979.5,407.5"/>
+     </g>
+     <g fill="#E9E8DF">
+      <rect stroke="none" x="96.5" y="410.5" width="880" height="39"/>
+     </g>
+     <text stroke="none" x="536.5" y="430" dy="11.04" text-anchor="middle">Gemma 12B</text>
+     <g stroke="#DBD9CA">
+      <path fill="none" d="M96.5,410.5 L96.5,449.5 L976.5,449.5 L976.5,410.5 z"/>
+     </g>
+     <g>
+      <clipPath id="clip10" clip-path="url(#clip1)">
+       <path d="M17.5,438.5 L17.5,829.5 L97.5,829.5 L97.5,438.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip10)">
+       <g stroke="#BAB2AB">
+        <path fill="none" d="M93.5,780.5 L96.5,780.5"/>
+        <path fill="none" d="M93.5,714.5 L96.5,714.5"/>
+        <path fill="none" d="M93.5,648.5 L96.5,648.5"/>
+        <path fill="none" d="M93.5,581.5 L96.5,581.5"/>
+        <path fill="none" d="M93.5,515.5 L96.5,515.5"/>
+        <path fill="none" d="M93.5,449.5 L96.5,449.5"/>
+        <path fill="none" d="M90.5,813.5 L96.5,813.5"/>
+        <path fill="none" d="M90.5,747.5 L96.5,747.5"/>
+        <path fill="none" d="M90.5,681.5 L96.5,681.5"/>
+        <path fill="none" d="M90.5,614.5 L96.5,614.5"/>
+        <path fill="none" d="M90.5,548.5 L96.5,548.5"/>
+        <path fill="none" d="M90.5,482.5 L96.5,482.5"/>
+       </g>
+       <g font-family="Segoe UI Black" font-size="18">
+        <text stroke="none" x="88.5" y="813.5" dy="7.73" text-anchor="end">0.0%</text>
+        <text stroke="none" x="88.5" y="747.5" dy="7.73" text-anchor="end">20.0%</text>
+        <text stroke="none" x="88.5" y="681.5" dy="7.73" text-anchor="end">40.0%</text>
+        <text stroke="none" x="88.5" y="614.5" dy="7.73" text-anchor="end">60.0%</text>
+        <text stroke="none" x="88.5" y="548.5" dy="7.73" text-anchor="end">80.0%</text>
+        <text stroke="none" x="88.5" y="482.5" dy="7.73" text-anchor="end">100.0%</text>
+       </g>
+      </g>
+     </g>
+     <g>
+      <clipPath id="clip11" clip-path="url(#clip1)">
+       <path d="M17.5,438.5 L17.5,829.5 L97.5,829.5 L97.5,438.5 z" clip-rule="evenodd"/>
+      </clipPath>
+      <g clip-path="url(#clip11)"/>
+     </g>
+     <g fill="#FFFFFF">
+      <rect stroke="none" x="96.5" y="449.5" width="880" height="364"/>
+     </g>
+     <g>
+      <g>
+       <clipPath id="clip12" clip-path="url(#clip1)">
+        <path d="M96.5,449.5 L96.5,813.5 L976.5,813.5 L976.5,449.5 z" clip-rule="evenodd"/>
+       </clipPath>
+       <g clip-path="url(#clip12)">
+        <g>
+         <g stroke="none" fill="#5777C4">
+          <rect x="109.7" y="482.59" width="46.93" height="330.91"/>
+          <rect x="183.03" y="796.33" width="46.93" height="17.17"/>
+          <rect x="256.37" y="796.33" width="46.93" height="17.17"/>
+          <rect x="329.7" y="796.33" width="46.93" height="17.17"/>
+          <rect x="403.03" y="482.59" width="46.93" height="330.91"/>
+          <rect x="476.37" y="796.33" width="46.93" height="17.17"/>
+          <rect x="549.7" y="482.59" width="46.93" height="330.91"/>
+          <rect x="623.03" y="796.33" width="46.93" height="17.17"/>
+          <rect x="696.37" y="796.33" width="46.93" height="17.17"/>
+          <rect x="769.7" y="796.33" width="46.93" height="17.17"/>
+          <rect x="843.03" y="482.59" width="46.93" height="330.91"/>
+          <rect x="916.37" y="796.33" width="46.93" height="17.17"/>
+         </g>
+         <g font-family="Segoe UI Black" font-size="18">
+          <text stroke="none" x="133.17" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="206.5" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="279.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="353.17" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="426.5" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="499.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="573.17" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="646.5" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="719.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="793.17" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="866.5" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="939.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g stroke-linecap="square" stroke="#BAB2AB">
+      <path fill="none" d="M96.5,813.5 L96.5,449.5 L976.5,449.5 L976.5,813.5 L96.5,813.5"/>
+     </g>
+     <g fill="#E9E8DF">
+      <rect stroke="none" x="979.5" y="410.5" width="880" height="39"/>
+     </g>
+     <text stroke="none" x="1419.5" y="430" dy="11.04" text-anchor="middle">Gemma 27B</text>
+     <g stroke="#DBD9CA">
+      <path fill="none" d="M979.5,410.5 L979.5,449.5 L1859.5,449.5 L1859.5,410.5 z"/>
+     </g>
+     <g fill="#FFFFFF">
+      <rect stroke="none" x="979.5" y="449.5" width="880" height="364"/>
+     </g>
+     <g>
+      <g>
+       <clipPath id="clip13" clip-path="url(#clip1)">
+        <path d="M979.5,449.5 L979.5,813.5 L1859.5,813.5 L1859.5,449.5 z" clip-rule="evenodd"/>
+       </clipPath>
+       <g clip-path="url(#clip13)">
+        <g>
+         <g stroke="none" fill="#5777C4">
+          <rect x="992.7" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1066.03" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1139.37" y="796.33" width="46.93" height="17.17"/>
+          <rect x="1212.7" y="796.33" width="46.93" height="17.17"/>
+          <rect x="1286.03" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1359.37" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1432.7" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1506.03" y="798.48" width="46.93" height="15.02"/>
+          <rect x="1579.37" y="796.33" width="46.93" height="17.17"/>
+          <rect x="1652.7" y="809.66" width="46.93" height="3.84"/>
+          <rect x="1726.03" y="482.59" width="46.93" height="330.91"/>
+          <rect x="1799.37" y="799.06" width="46.93" height="14.44"/>
+         </g>
+         <g font-family="Segoe UI Black" font-size="18">
+          <text stroke="none" x="1016.17" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1089.5" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1162.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="1236.17" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="1309.5" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1382.83" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1456.17" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1529.5" y="798.48" dy="-4.68" text-anchor="middle">4.5%</text>
+          <text stroke="none" x="1602.83" y="796.33" dy="-4.68" text-anchor="middle">5.2%</text>
+          <text stroke="none" x="1676.17" y="809.66" dy="-4.68" text-anchor="middle">1.2%</text>
+          <text stroke="none" x="1749.5" y="482.59" dy="-4.68" text-anchor="middle">100.0%</text>
+          <text stroke="none" x="1822.83" y="799.06" dy="-4.68" text-anchor="middle">4.4%</text>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+     <g stroke-linecap="square" stroke="#BAB2AB">
+      <path fill="none" d="M979.5,813.5 L979.5,449.5 L1859.5,449.5 L1859.5,813.5 L979.5,813.5"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
